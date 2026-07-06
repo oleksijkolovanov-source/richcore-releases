@@ -1,2 +1,11 @@
-# richcore-releases
-RichCore Tools - Release Distribution
+# RichCore Tools
+
+Система управління для адміністраторів.
+
+## Встановлення
+
+Завантажте останню версію інсталятора з розділу [Releases](https://github.com/oleksijkolovanov-source/richcore-releases/releases/latest).
+
+### Автоматичне оновлення
+Програма автоматично перевіряє наявність нових версій при кожному запуску.
+Коли доступне оновлення — з'явиться повідомлення з кнопкою «Оновити».
